@@ -29,19 +29,19 @@ Welcome to **Car Vault**, a modern and user-friendly car rental platform that al
 
 
 
-### 2. Registration Page
-![Registration Page](registration(3).png)
+### 1. Registration Page
+![Registration Page](registration (3).png)
 
-### 3. Login Page
-![Login Page](login(2).png)
+### 2. Login Page
+![Login Page](login (2).png)
 
-### 4. Home Page
+### 3. Home Page
 ![Home Page](homepage.png)
 
-### 5. Booking Page
+### 4. Booking Page
 ![Booking Page](booingspage.png)
 
-### 6. View Bookings 
+### 4. View Bookings 
 ![ View Bookings ](viewbookings.png)
 
 ---
