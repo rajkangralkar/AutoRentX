@@ -71,3 +71,10 @@ Ensure you have the following installed:
 1. Clone this repository:
    ```bash
   https://github.com/sumeetkamble1/Car-Vault.git
+
+# Watch my Video
+
+[![Watch the video](https://img.youtube.com/vi/YrQcX_O7wYw/0.jpg)](https://youtu.be/YrQcX_O7wYw?si=gDIFVfNXNLSOXS40)
+
+Click the image above to watch the video on YouTube!
+
