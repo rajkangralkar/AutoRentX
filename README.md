@@ -69,8 +69,7 @@ Ensure you have the following installed:
 ### Installation
 
 1. Clone this repository:
-   ```bash
-  https://github.com/sumeetkamble1/Car-Vault.git
+   ```bash https://github.com/sumeetkamble1/Car-Vault.git
 
 # Watch my Video
 
