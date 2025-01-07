@@ -1,0 +1,129 @@
+/* General Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: "Arial", sans-serif;
+    background: linear-gradient(135deg, hsl(210, 50%, 50%), hsl(0, 50%, 50%));
+    background-blend-mode: overlay; /* Combine gradients for a bold look */
+    animation: gradient-shift 10s ease infinite;
+    background-size: 400% 400%;
+    height: 100%;
+  }
+
+  body {
+    transform: scale(1.0); /* Scale the entire website by 10% */
+    transform-origin: top center; /* Scale from the top center */
+  }
+  /* Gradient Animation */
+  @keyframes gradient-shift {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  /* Header Styling */
+  .header {
+    background-color: hwb(0 100% 0% / 0.9); /* Slight transparency for gradient effect */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 40px 80px; /* Increased padding for a bigger header */
+  }
+  
+  .header h1 {
+    margin: 0;
+    font-size: 40px; /* Larger header text */
+    color: orangered;
+    transition: color 0.3s ease; /* Smooth color change on hover */
+  }
+  
+  .header h1:hover {
+    color: #ff6347; /* Slightly lighter orange on hover */
+    cursor: pointer; /* Pointer cursor for hover feedback */
+  }
+  
+  .header .d-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .header .ant-btn {
+    background-color: orangered;
+    color: #fff;
+    border: none;
+    font-size: 20px; /* Larger button text */
+    padding: 20px 24px; /* Bigger button */
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth hover effects */
+  }
+  
+  .header .ant-btn:hover {
+    background-color: #ff4500;
+    transform: scale(1.05); /* Slight zoom on hover */
+    cursor: pointer;
+  }
+  
+  /* Content Styling */
+  .content {
+    padding: 60px; /* Increased padding for more space */
+    min-height: calc(100vh - 260px); /* Adjusted for larger header and footer */
+    font-size: 20px; /* Larger content text */
+    line-height: 1.6; /* Improved readability */
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+  }
+  
+  /* Footer Styling */
+  .footer {
+    background-color: rgba(255, 255, 255, 0.9); /* Slight transparency */
+    padding: 40px 20px; /* Increased padding for a larger footer */
+    text-align: center;
+    box-shadow: 0px -2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .footer p {
+    margin: 12px 0; /* Adjusted spacing between paragraphs */
+    color: #5a5a5a;
+    font-size: 18px; /* Larger footer text */
+    transition: color 0.3s ease;
+  }
+  
+  .footer p:hover {
+    color: orangered;
+    cursor: pointer;
+  }
+  
+  /* Links Styling */
+  a {
+    text-decoration: none;
+    color: orangered;
+    transition: color 0.3s ease;
+  }
+  
+  a:hover {
+    color: #ff6347;
+    text-decoration: underline; /* Add underline on hover for links */
+  }
+  
+  /* Button Styling */
+  button {
+    background-color: orangered;
+    color: #fff;
+    font-size: 15px;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  button:hover {
+    background-color: #ff4500;
+    transform: scale(1.05); /* Slight zoom effect */
+    cursor: pointer;
+  }
+  

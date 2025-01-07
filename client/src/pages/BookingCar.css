@@ -1,0 +1,76 @@
+/* BookingCar.css */
+
+body {
+    transform: scale(0.95); /* Zoom out effect */
+    transform-origin: top center;
+  }
+  
+  .carimg2 {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+  
+  .bs1 {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    padding: 10px; /* Reduced padding */
+  }
+  
+  .text-right {
+    text-align: right;
+  }
+  
+  .btn1 {
+    background-color: #1890ff;
+    color: white;
+    border: none;
+    padding: 8px 18px; /* Reduced padding */
+    font-size: 14px; /* Slightly smaller button font */
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .btn1:hover {
+    background-color: #40a9ff;
+  }
+  
+  .mt-2 {
+    margin-top: 8px; /* Reduced margin */
+  }
+  
+  .mt-3 {
+    margin-top: 16px; /* Reduced margin */
+  }
+  
+  .mt-5 {
+    margin-top: 40px; /* Reduced margin */
+  }
+  
+  .w-100 {
+    width: 100%;
+  }
+  
+  .text-left {
+    text-align: left;
+  }
+  
+  .p-2 {
+    padding: 8px; /* Reduced padding */
+  }
+  
+  .p-3 {
+    padding: 16px; /* Reduced padding */
+  }
+  
+  h3, p, label, .ant-checkbox-wrapper {
+    font-size: 16px; /* Slightly smaller font */
+  }
+  
+  .ant-picker, .ant-checkbox {
+    font-size: 14px; /* Adjusted font for inputs */
+  }
+  
+  .ant-divider {
+    font-size: 18px; /* Reduced section header size */
+  }
+  

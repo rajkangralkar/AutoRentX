@@ -1,0 +1,61 @@
+/* Basic styling for the form container */
+.bs1 {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Layout for Row */
+.mt-5 {
+    margin-top: 40px;
+}
+
+/* Button styling */
+.btn1 {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn1:hover {
+    background-color: #45a049;
+}
+
+/* Form heading */
+h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Styling for form labels */
+.ant-form-item-label {
+    font-weight: 500;
+}
+
+/* Input field styling */
+.ant-input {
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #d9d9d9;
+    transition: border-color 0.3s ease;
+}
+
+.ant-input:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+/* Spinner alignment */
+.spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
