@@ -27,23 +27,22 @@ Welcome to **Car Vault**, a modern and user-friendly car rental platform that al
 
 > **Note**: Ensure the images are uploaded to the `images` folder in your repository.
 
-### 1. Website Overview
-![Website Overview](images/car-vault-overview.png)
+
 
 ### 2. Registration Page
-![Registration Page](images/registration-page.png)
+![Registration Page](registration(3).png)
 
 ### 3. Login Page
-![Login Page](images/login-page.png)
+![Login Page](login(2).png)
 
 ### 4. Home Page
-![Home Page](images/home-page.png)
+![Home Page](homepage.png)
 
 ### 5. Booking Page
-![Booking Page](images/booking-page.png)
+![Booking Page](booingspage.png)
 
-### 6. Review Page
-![Review Page](images/review-page.png)
+### 6. View Bookings 
+![ View Bookings ](viewbookings.png)
 
 ---
 
