@@ -66,10 +66,13 @@ Ensure you have the following installed:
 - **Node.js**: [Download here](https://nodejs.org/)
 - **Git**: [Download here](https://git-scm.com/)
 
-### Installation
+# Clone This Repository
 
-1. Clone this repository:
-   ```bash https://github.com/sumeetkamble1/Car-Vault.git
+To clone this repository, run the following command in your terminal:
+
+```bash
+git clone https://github.com/sumeetkamble1/Car-Vault.git
+
 
 # Watch my Video
 
